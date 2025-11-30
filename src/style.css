@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:#f5f7fa;
+  color: #222;
+  display:flex;
+  justify-content:center;
+  padding: 40px 20px;
+}
+
+.app-container{
+  width: 420px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(20,30,40,0.08);
+  padding: 20px;
+}
+
+.app-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom: 12px;
+}
+.app-header h1{
+  font-size: 20px;
+  margin:0;
+}
+
+.input-row {
+  display:flex;
+  gap:8px;
+  margin-bottom: 12px;
+}
+.input-row input[type="text"]{
+  flex:1;
+  padding:10px 12px;
+  border:1px solid #e6e9ef;
+  border-radius:6px;
+  font-size:14px;
+}
+.input-row button{
+  padding:10px 14px;
+  border: none;
+  background: #2f80ed;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.todo-list { margin-bottom: 14px; padding:0; list-style:none; max-height:360px; overflow:auto; }
+.todo-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #f0f3f6;
+  background:#fff;
+  margin-bottom:8px;
+}
+.todo-left{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  flex:1;
+}
+.todo-text{
+  font-size:15px;
+  color:#222;
+}
+
+.btn-group { display:flex; gap:8px; }
+.btn {
+  border:none;
+  padding:6px 8px;
+  background:#f1f4f8;
+  border-radius:6px;
+  cursor:pointer;
+}
+.btn.del { background:#ffecec; color:#d32f2f; }
+
+.footer {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  border-top:1px dashed #eee;
+  padding-top:10px;
+  font-size:14px;
+}
+.footer .stats { color:#666; }
+.footer .clear-btn { background:#ff6b6b; color:#fff; border:none; padding:8px 10px; border-radius:6px; cursor:pointer; }
